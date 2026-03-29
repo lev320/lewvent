@@ -1,0 +1,119 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+header{
+    background:  #1b54dd;
+
+text-align: center;
+
+padding-top: 32px;
+padding-bottom: 32px;
+}
+
+.header_title h1{
+    
+font-weight: 700;
+
+font-size: 36px;
+
+color:  #fff
+
+
+
+}
+
+.header_subtitle h2{
+    
+font-weight: 700;
+font-size: 24px;
+color:  #fff;
+}
+
+.header_text p{
+font-weight: 400;
+font-size: 14px;
+color: #fff;
+}
+.main_item{
+    display: flex;
+    align-items: center;
+    gap: 37px;
+    margin: 10px 0;
+
+
+
+}
+.container{
+width: 100%;
+margin: 0 auto;
+max-width: 480px    ;
+}
+
+.item_super{
+    
+font-weight: 700;
+font-size: 24px;
+color: #262626;
+
+}
+
+.item_text{
+    font-size: 14px;
+    color:  #262626;
+}
+
+.link a{
+font-weight: 600;
+font-size: 14px;
+text-decoration: none;
+
+color:  #1b54dd;
+}
+
+.rol_item{
+    display: flex;
+    align-items: center;
+    gap: 37px;
+    margin: 10px 0;
+}
+
+.ral_item{
+display: flex;
+align-items: center;
+    gap: 37px;
+    margin: 10px 0;
+}
+.ral_button button{
+    border-radius: 2px;
+padding: 12px 24px;
+width: 110px;
+height: 41px;
+background:   #1b54dd;
+border: none;
+
+
+font-weight: 600;
+font-size: 14px;
+color:white;
+}
+.ral_button{
+    text-align: center;
+}
+
+footer{
+    text-align: center;
+    padding: 26px 0;
+
+    background:  #e8e8e8;;
+
+
+
+
+
+}
+
+
+
